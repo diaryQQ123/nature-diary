@@ -1,0 +1,33 @@
+# ===== 环境变量与密钥（含数据库密码，禁止提交）=====
+.env
+.env.local
+*.pem
+*.key
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== 本地数据库文件 =====
+*.db
+*.sqlite
+*.sqlite3
+
+# ===== Node / 前端 =====
+node_modules/
+dist/
+unpackage/
+
+# ===== 日志 =====
+*.log
+logs/
+
+# ===== 编辑器 / 系统文件 =====
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
