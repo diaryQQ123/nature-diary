@@ -2,8 +2,8 @@
 const API_BASE = '/api'
 // #endif
 
-// #ifndef H5
-const API_BASE = 'http://localhost:8000/api'
+// #ifdef MP-WEIXIN
+const API_BASE = 'http://118.25.105.38:8081/api'
 // #endif
 
 // 获取所有记录

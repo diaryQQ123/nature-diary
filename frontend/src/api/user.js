@@ -1,6 +1,15 @@
 import { getRecord, updateRecord } from '@/api/record.js'
 
-const API_BASE = process.env.NODE_ENV === 'development' ? '/api' : 'http://localhost:8000/api'
+//const API_BASE = process.env.NODE_ENV === 'development' ? '/api' : 'http://localhost:8000/api'
+// H5 网页
+// #ifdef H5
+const API_BASE = '/api'
+// #endif
+
+// 微信小程序（目前仅用于开发调试）
+// #ifdef MP-WEIXIN
+const API_BASE = 'http://118.25.105.38:8081/api'
+// #endif
 
 // 获取当前用户信息（从 localStorage 或其他地方获取 userId）
 const getUserId = () => {
